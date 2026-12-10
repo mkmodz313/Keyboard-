@@ -1,0 +1,31 @@
+
+name: Fork Protection
+
+on:
+  pull_request:
+    branches:
+      - main
+
+permissions:
+  contents: read
+  pull-requests: read
+
+jobs:
+  fork-check:
+    name: Verify Fork Contribution
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check Pull Request Source
+        env:
+          HEAD_REPO: ${{ github.event.pull_request.head.repo.full_name }}
+          BASE_REPO: ${{ github.repository }}
+        run: |
+          echo "Checking contribution source..."
+
+          if [ "$HEAD_REPO" = "$BASE_REPO" ]; then
+            echo "ERROR: Changes must come from a fork."
+            exit 1
+          fi
+
+          echo "SUCCESS: Fork contribution verified."

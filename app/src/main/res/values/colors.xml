@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="kb_black">#050005</color>
+    <color name="kb_pink">#FF4FA8</color>
+    <color name="kb_pink_soft">#FF9CD0</color>
+    <color name="kb_pink_deep">#C21A78</color>
+    <color name="kb_white">#FFF2FA</color>
+    <color name="kb_ok">#7CFFB2</color>
+</resources>

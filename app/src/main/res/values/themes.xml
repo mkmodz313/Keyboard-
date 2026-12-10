@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.MyraKb" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowBackground">@color/kb_black</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+        <item name="colorPrimary">@color/kb_pink</item>
+        <item name="colorPrimaryDark">@color/kb_pink_deep</item>
+        <item name="colorAccent">@color/kb_pink</item>
+        <item name="android:textColorPrimary">@color/kb_white</item>
+    </style>
+</resources>

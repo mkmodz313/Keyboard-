@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MYRA Keyboard</string>
+    <string name="kb_tagline">STYLE · TYPE · SHINE</string>
+    <string name="kb_enable">ENABLE KEYBOARD</string>
+    <string name="kb_select">SELECT KEYBOARD</string>
+    <string name="kb_step1">STEP 1</string>
+    <string name="kb_step2">STEP 2</string>
+</resources>
